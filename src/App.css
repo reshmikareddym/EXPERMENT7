@@ -1,0 +1,162 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Header */
+.header {
+  background: #172554;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+.header h2 {
+  margin: 0 0 8px;
+}
+
+.header p {
+  margin: 0;
+  color: #cbd5e1;
+}
+
+/* Summary Dashboard */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: 30px auto 0;
+  padding: 0 30px;
+}
+
+.summary-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.summary-card h3 {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.summary-card p {
+  color: #2563eb;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+/* Student Records */
+.student-list {
+  padding: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.student-list h2 {
+  margin-bottom: 25px;
+}
+
+.student-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+/* Student Card */
+.student-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.student-card:hover {
+  transform: translateY(-4px);
+}
+
+.student-card h3 {
+  color: #1d4ed8;
+  margin-top: 0;
+}
+
+.student-card p {
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* View Details Button */
+.student-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.student-card button:hover {
+  background: #1d4ed8;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  color: #1e293b;
+}
+
+.modal-content button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  background: #e2e8f0;
+  padding: 7px 11px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .student-container {
+    grid-template-columns: 1fr;
+  }
+
+  .student-list {
+    padding: 20px;
+  }
+}
